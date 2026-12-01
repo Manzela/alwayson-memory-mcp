@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "name": "AlwaysOn Memory",
+  "tagline": "New AI session. Same project context.",
+  "description": "Persistent project memory, structured handoffs, and project-scoped team knowledge accessible from Claude, Claude Code, Cursor, VS Code, Codex, Grok, and any MCP client. Every memory is visible, editable, automatically scrubbed of secrets, and exportable anytime.",
+  "category": "Developer Tools",
+  "support_email": "support@always-on.cloud",
+  "remote_mcp_url": "https://always-on.cloud/mcp",
+  "icon_url": "https://always-on.cloud/icon-512.png",
+  "icons": {
+    "dark_png": "https://always-on.cloud/icon-512.png",
+    "light_png": "https://always-on.cloud/icon-light-512.png",
+    "dark_svg": "https://always-on.cloud/icon-dark.svg",
+    "light_svg": "https://always-on.cloud/icon-light.svg"
+  },
+  "transport": "streamable-http",
+  "authentication": {
+    "type": "oauth2",
+    "dynamic_client_registration": true,
+    "pkce": "S256",
+    "scopes": ["mcp:access", "offline_access"],
+    "refresh_tokens": "rotating",
+    "authorization_server_metadata": "https://always-on.cloud/.well-known/oauth-authorization-server",
+    "protected_resource_metadata": "https://always-on.cloud/.well-known/oauth-protected-resource"
+  },
+  "links": {
+    "website": "https://always-on.cloud",
+    "documentation": "https://always-on.cloud/docs",
+    "skill": "https://always-on.cloud/skill.md",
+    "privacy_policy": "https://always-on.cloud/privacy",
+    "terms_of_service": "https://always-on.cloud/terms",
+    "server_card": "https://always-on.cloud/.well-known/mcp/server-card.json"
+  },
+  "example_prompts": [
+    "Save our API versioning decision to AlwaysOn memory under project 'atlas'.",
+    "Load my AlwaysOn briefing for project 'atlas' before we start.",
+    "Leave a handoff in AlwaysOn memory with what's finished and the next steps."
+  ]
+}

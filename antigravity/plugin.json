@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "alwayson-memory",
+  "displayName": "AlwaysOn Memory",
+  "version": "3.1.0",
+  "description": "Persistent project memory, structured session handoffs, and project-scoped team knowledge for AI tools over Streamable HTTP MCP.",
+  "category": [
+    "Developer Tools",
+    "Productivity"
+  ],
+  "author": {
+    "name": "AlwaysOn Memory",
+    "email": "support@always-on.cloud",
+    "url": "https://always-on.cloud"
+  },
+  "homepage": "https://always-on.cloud/docs",
+  "repository": "https://github.com/Manzela/alwayson-memory-mcp",
+  "license": "MIT",
+  "keywords": [
+    "memory",
+    "mcp",
+    "handoff",
+    "context",
+    "project-memory",
+    "team-knowledge",
+    "alwayson"
+  ]
+}

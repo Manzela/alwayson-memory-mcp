@@ -1,0 +1,22 @@
+{
+  "name": "alwayson-memory",
+  "version": "3.1.0",
+  "description": "Persistent project memory, structured session handoffs, and project-scoped team knowledge over Streamable HTTP MCP. Docs: https://always-on.cloud/docs | Agent skill: https://always-on.cloud/skill.md",
+  "author": {
+    "name": "AlwaysOn Memory",
+    "email": "support@always-on.cloud",
+    "url": "https://always-on.cloud"
+  },
+  "homepage": "https://always-on.cloud/docs",
+  "keywords": [
+    "memory",
+    "mcp",
+    "handoff",
+    "context",
+    "project-memory",
+    "team-knowledge",
+    "alwayson"
+  ],
+  "repository": "https://github.com/Manzela/alwayson-memory-mcp",
+  "license": "MIT"
+}

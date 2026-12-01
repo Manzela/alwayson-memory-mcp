@@ -1,0 +1,16 @@
+{
+  "name": "alwayson-memory",
+  "version": "3.1.0",
+  "description": "Persistent project memory, structured session handoffs, and project-scoped team knowledge over Streamable HTTP MCP. Docs: https://always-on.cloud/docs | Skill: https://always-on.cloud/skill.md | Support: support@always-on.cloud",
+  "mcpServers": {
+    "alwayson": {
+      "httpUrl": "https://always-on.cloud/mcp",
+      "authProviderType": "dynamic_discovery",
+      "oauth": {
+        "enabled": true,
+        "scopes": ["mcp:access", "offline_access"]
+      },
+      "timeout": 30000
+    }
+  }
+}

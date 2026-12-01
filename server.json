@@ -1,0 +1,40 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "cloud.always-on/memory",
+  "title": "AlwaysOn Memory",
+  "description": "Persistent project memory, structured handoffs, and project-scoped team knowledge for AI tools.",
+  "version": "3.1.0",
+  "websiteUrl": "https://always-on.cloud",
+  "icons": [
+    {
+      "src": "https://always-on.cloud/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ],
+      "theme": "dark"
+    },
+    {
+      "src": "https://always-on.cloud/icon-light-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ],
+      "theme": "light"
+    },
+    {
+      "src": "https://always-on.cloud/favicon.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://always-on.cloud/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/Manzela/alwayson-memory-mcp",
+    "source": "github"
+  }
+}

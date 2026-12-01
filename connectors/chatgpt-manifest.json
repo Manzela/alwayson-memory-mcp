@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "name": "AlwaysOn Memory",
+  "short_description": "Persistent project memory and session handoffs across all your AI tools.",
+  "description": "Keep project decisions, coding conventions, preferences, and unfinished session handoffs in one isolated workspace that ChatGPT, Claude, Grok, Cursor, VS Code, Claude Code, and any MCP client can retrieve across fresh sessions. Every memory is inspectable, editable, automatically scrubbed of secrets, and exportable anytime.",
+  "category": "Developer Tools",
+  "homepage_url": "https://always-on.cloud",
+  "documentation_url": "https://always-on.cloud/docs",
+  "privacy_policy_url": "https://always-on.cloud/privacy",
+  "terms_of_service_url": "https://always-on.cloud/terms",
+  "support_email": "support@always-on.cloud",
+  "icons": {
+    "dark_png": "https://always-on.cloud/icon-512.png",
+    "light_png": "https://always-on.cloud/icon-light-512.png",
+    "dark_svg": "https://always-on.cloud/icon-dark.svg",
+    "light_svg": "https://always-on.cloud/icon-light.svg"
+  },
+  "og_image": "https://always-on.cloud/og.png",
+  "mcp": {
+    "transport": "streamable-http",
+    "endpoint": "https://always-on.cloud/mcp",
+    "protocol_versions": ["2025-11-25", "2025-06-18", "2025-03-26", "2024-11-05"],
+    "server_card_url": "https://always-on.cloud/.well-known/mcp/server-card.json"
+  },
+  "auth": {
+    "type": "oauth2",
+    "pkce_required": true,
+    "code_challenge_method": "S256",
+    "dynamic_client_registration": true,
+    "authorization_server_metadata": "https://always-on.cloud/.well-known/oauth-authorization-server",
+    "protected_resource_metadata": "https://always-on.cloud/.well-known/oauth-protected-resource",
+    "scopes": ["mcp:access", "offline_access"],
+    "refresh_tokens_rotating": true,
+    "rfc9207_iss_supported": true
+  },
+  "starter_prompts": [
+    "Save a project decision in AlwaysOn memory for project 'atlas': we launch with monthly billing first and add annual plans after the pilot.",
+    "Check AlwaysOn memory for project 'atlas': what did we decide about launch billing?",
+    "Leave a session handoff in AlwaysOn memory summarizing what we completed and the next 3 steps."
+  ],
+  "reviewer_verification_checklist": [
+    "All 16 tools declare explicit title (<=64 chars) and MCP annotations (readOnlyHint, destructiveHint, idempotentHint, openWorldHint).",
+    "Domain ownership challenge served at https://always-on.cloud/.well-known/openai-apps-challenge once OPENAI_APPS_CHALLENGE_TOKEN is set.",
+    "OAuth 2.1 Dynamic Client Registration (POST /oauth/register), PKCE S256, rotating refresh tokens, and RFC 9207 iss parameter active.",
+    "No silent conversation capture; writes occur only when a tool is explicitly invoked.",
+    "Automatic secret redaction on every memory write and full SHA-256 JSON export in Settings."
+  ]
+}

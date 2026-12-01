@@ -1,0 +1,34 @@
+{
+  "name": "AlwaysOn Memory",
+  "description": "Persistent project memory and session handoffs for Grok Web Connectors, Grok Build CLI, and xAI API Remote MCP tools.",
+  "support_email": "support@always-on.cloud",
+  "homepage_url": "https://always-on.cloud",
+  "documentation_url": "https://always-on.cloud/docs",
+  "privacy_policy_url": "https://always-on.cloud/privacy",
+  "terms_of_service_url": "https://always-on.cloud/terms",
+  "remote_mcp_url": "https://always-on.cloud/mcp",
+  "icon_url": "https://always-on.cloud/icon-512.png",
+  "icons": {
+    "dark_png": "https://always-on.cloud/icon-512.png",
+    "light_png": "https://always-on.cloud/icon-light-512.png",
+    "dark_svg": "https://always-on.cloud/icon-dark.svg",
+    "light_svg": "https://always-on.cloud/icon-light.svg"
+  },
+  "transport": "streamable-http",
+  "grok_web_connectors": {
+    "url": "https://grok.com/connectors",
+    "server_url": "https://always-on.cloud/mcp",
+    "auth": "OAuth 2.1 (automatic discovery)"
+  },
+  "grok_cli": {
+    "command": "grok mcp add --transport http alwayson https://always-on.cloud/mcp --header \"Authorization: Bearer ${ALWAYSON_MEMORY_KEY}\"",
+    "verify": "grok mcp doctor alwayson"
+  },
+  "xai_api_tool": {
+    "type": "mcp",
+    "server_url": "https://always-on.cloud/mcp",
+    "server_label": "alwayson",
+    "server_description": "Persistent project memory, search, and session handoffs",
+    "authorization": "Bearer YOUR_CONNECTION_KEY"
+  }
+}

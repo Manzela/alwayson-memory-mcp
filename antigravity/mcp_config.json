@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "alwayson": {
+      "url": "https://always-on.cloud/mcp"
+    }
+  }
+}

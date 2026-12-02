@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "alwayson-memory-mcp",
+  "version": "3.1.0",
+  "description": "Official Claude Code plugin marketplace for AlwaysOn Memory — persistent project memory, structured session handoffs, and project-scoped team knowledge over Streamable HTTP MCP.",
+  "owner": {
+    "name": "AlwaysOn Memory",
+    "email": "support@always-on.cloud",
+    "url": "https://always-on.cloud"
+  },
+  "plugins": [
+    {
+      "name": "alwayson-memory",
+      "version": "3.1.0",
+      "description": "Persistent project memory, FTS5 keyword search, structured session handoffs, and project-scoped team knowledge over Streamable HTTP MCP (https://always-on.cloud/mcp).",
+      "category": "productivity",
+      "author": {
+        "name": "AlwaysOn Memory",
+        "email": "support@always-on.cloud",
+        "url": "https://always-on.cloud"
+      },
+      "homepage": "https://always-on.cloud/docs",
+      "repository": "https://github.com/Manzela/alwayson-memory-mcp",
+      "license": "MIT",
+      "keywords": [
+        "memory",
+        "mcp",
+        "handoff",
+        "context",
+        "project-memory",
+        "team-knowledge",
+        "alwayson"
+      ],
+      "source": {
+        "source": "github",
+        "repo": "Manzela/alwayson-memory-mcp"
+      }
+    }
+  ]
+}

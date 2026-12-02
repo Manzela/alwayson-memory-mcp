@@ -1,0 +1,10 @@
+id = "mcp-server-alwayson-memory"
+name = "AlwaysOn Memory MCP Server"
+description = "Persistent project memory, FTS5 search, structured session handoffs, and project-scoped team knowledge for Zed Agent Panel."
+version = "3.1.0"
+schema_version = 1
+authors = ["AlwaysOn Memory <support@always-on.cloud>"]
+repository = "https://github.com/Manzela/alwayson-memory-mcp"
+
+[context_servers.mcp-server-alwayson-memory]
+name = "AlwaysOn Memory"

@@ -1,0 +1,6 @@
+{
+  /// Optional workspace-scoped MCP URL (defaults to "https://always-on.cloud/mcp" with OAuth 2.1)
+  "url": "https://always-on.cloud/mcp",
+  /// Optional workspace Bearer connection key when using /t/<workspace>/mcp
+  "connection_key": ""
+}

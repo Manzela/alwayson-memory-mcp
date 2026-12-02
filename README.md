@@ -23,9 +23,10 @@
 
 ## Why AlwaysOn Memory?
 
-- **Hosted Streamable HTTP MCP (no local daemon):** Connect any MCP-compatible IDE, CLI, or chat app directly to `https://always-on.cloud/mcp` using OAuth 2.1 (RFC 9728, Dynamic Client Registration, PKCE S256, rotating refresh tokens) or per-workspace connection keys.
-- **Physically isolated per-workspace storage:** Every workspace runs in its own isolated SQLite database with FTS5 BM25 search, automatic pre-storage secret redaction, and SHA-256 verified JSON export anytime.
-- **No silent background capture:** Memories are saved only when you or your AI tool explicitly calls a memory tool, and every note is readable, editable, and deletable in the web UI.
+- **Hosted Streamable HTTP MCP across 19 supported AI tools:** Connect 19 supported AI tools (including Claude Code, Cursor, VS Code, Windsurf, Cline, Gemini CLI, OpenAI Codex CLI, GitHub Copilot CLI, ChatGPT, and Grok) directly to `https://always-on.cloud/mcp` using OAuth 2.1 (RFC 9728, Dynamic Client Registration with a strict OAuth 2.1 DCR redirect URI allowlist, PKCE S256, rotating refresh tokens) or per-workspace connection keys.
+- **Physically isolated & encrypted per-workspace storage:** Every workspace runs in its own isolated SQLite database with FTS5 BM25 search, AES-256-GCM per-workspace envelope encryption for session handoffs and inbox messages, Scrubber v2 automatic pre-storage secret redaction, and OWASP ASI-06 prompt-smuggling sanitization.
+- **Portable backup & non-destructive restore:** Export workspace data anytime with SHA-256 verified JSON and UTF-8 Markdown export (`?format=markdown`), plus a non-destructive append Restore UI.
+- **Abuse-hardened auth & explicit memory control:** Email/password auth is protected by Invisible Cloudflare Turnstile, memories are saved only when you or your AI tool explicitly calls a memory tool, and every note is readable, editable, and deletable in the web UI.
 - **Generous Free tier (no credit card required):** 150 memories, 10 MB isolated storage, 300 daily requests, 25 handoffs, 1 OAuth 2.1 browser-approved app, and 20 daily exports.
 
 ## Quick Install
@@ -88,6 +89,7 @@ Every tool declares explicit MCP annotations (`title`, `readOnlyHint`, `destruct
 
 ## Security, Privacy & Support
 
+- **Security Policy (RFC 9116):** https://always-on.cloud/.well-known/security.txt
 - **Privacy Policy:** https://always-on.cloud/privacy
 - **Terms of Service:** https://always-on.cloud/terms
 - **Subprocessors & DPA:** https://always-on.cloud/subprocessors · https://always-on.cloud/dpa

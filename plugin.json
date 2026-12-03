@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "alwayson-memory",
+  "version": "3.2.0",
+  "description": "Hosted remote MCP workspace for persistent project memory, structured session handoffs, and cross-tool team context across Kiro, Cursor, Claude Code, Codex, and web AI apps.",
+  "author": {
+    "name": "AlwaysOn",
+    "email": "support@always-on.cloud",
+    "url": "https://always-on.cloud"
+  },
+  "homepage": "https://always-on.cloud/?from=store-kiro",
+  "repository": "https://github.com/Manzela/alwayson-memory-mcp",
+  "license": "MIT",
+  "keywords": [
+    "memory",
+    "mcp",
+    "context",
+    "handoff",
+    "project-memory",
+    "team-knowledge",
+    "alwayson"
+  ]
+}

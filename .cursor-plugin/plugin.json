@@ -1,0 +1,27 @@
+{
+  "$schema": "https://cursor.com/schemas/cursor-plugin/plugin.json",
+  "name": "alwayson-memory",
+  "displayName": "AlwaysOn Memory",
+  "description": "Carry architecture decisions, explicit project memory, and active session handoffs between Cursor, Claude Code, Codex, and web AI apps over hosted Streamable HTTP MCP.",
+  "version": "3.2.0",
+  "publisher": "AlwaysOn",
+  "author": {
+    "name": "AlwaysOn",
+    "email": "support@always-on.cloud",
+    "url": "https://always-on.cloud"
+  },
+  "homepage": "https://always-on.cloud/?from=store-cursor",
+  "repository": "https://github.com/Manzela/alwayson-memory-mcp",
+  "license": "MIT",
+  "logo": "assets/icon-512.png",
+  "category": "Developer Tools",
+  "keywords": [
+    "memory",
+    "mcp",
+    "context",
+    "handoff",
+    "project-memory",
+    "team-knowledge",
+    "alwayson"
+  ]
+}

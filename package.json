@@ -1,0 +1,45 @@
+{
+  "name": "alwayson-memory-mcp",
+  "version": "3.2.0",
+  "description": "Zero-dependency companion CLI for AlwaysOn Memory: 19-client auto-detect setup, remote MCP & OAuth doctor, connectivity verify, and offline recall demo.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "bin": {
+    "alwayson-mcp": "./bin/alwayson-mcp.mjs",
+    "alwayson-memory-mcp": "./bin/alwayson-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "README.md",
+    "LICENSE",
+    "demo.tape"
+  ],
+  "scripts": {
+    "test": "node --test test/cli.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "alwayson",
+    "ai-memory",
+    "claude-code",
+    "cursor",
+    "codex",
+    "gemini-cli",
+    "doctor",
+    "cli"
+  ],
+  "homepage": "https://always-on.cloud",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Manzela/alwayson-memory-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Manzela/alwayson-memory-mcp/issues"
+  },
+  "author": "AlwaysOn (Manzela)"
+}

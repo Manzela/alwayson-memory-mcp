@@ -1,0 +1,51 @@
+name: Publish CLI to npm
+
+on:
+  workflow_dispatch:
+    inputs:
+      publish_short_alias:
+        description: "Also publish short alias package 'alwayson-mcp' so `npx alwayson-mcp setup` works directly"
+        type: boolean
+        default: true
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          registry-url: "https://registry.npmjs.org"
+
+      - name: Run CLI & S13 security test suite
+        run: node --test test/cli.test.mjs
+
+      - name: Publish alwayson-memory-mcp
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: npm publish --access public --provenance
+
+      - name: Publish short alias alwayson-mcp
+        if: ${{ inputs.publish_short_alias }}
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: |
+          TMP_DIR=$(mktemp -d)
+          cp -R bin lib LICENSE README.md demo.tape package.json "$TMP_DIR/"
+          node -e '
+            const fs = require("node:fs");
+            const p = process.argv[1];
+            const pkg = JSON.parse(fs.readFileSync(p, "utf8"));
+            pkg.name = "alwayson-mcp";
+            fs.writeFileSync(p, JSON.stringify(pkg, null, 2) + "\n");
+          ' "$TMP_DIR/package.json"
+          cd "$TMP_DIR"
+          npm publish --access public --provenance
+          rm -rf "$TMP_DIR"

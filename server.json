@@ -12,16 +12,15 @@
   },
   "icons": [
     {
-      "src": "https://always-on.cloud/icon-512.png",
-      "mimeType": "image/png",
-      "sizes": ["512x512"],
-      "theme": "dark"
-    },
-    {
       "src": "https://always-on.cloud/icon-light-512.png",
       "mimeType": "image/png",
       "sizes": ["512x512"],
       "theme": "light"
+    },
+    {
+      "src": "https://always-on.cloud/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
     },
     {
       "src": "https://always-on.cloud/favicon.svg",

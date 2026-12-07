@@ -3,23 +3,24 @@
   "name": "cloud.always-on/memory",
   "title": "AlwaysOn Memory",
   "description": "Persistent project memory, structured handoffs, and project-scoped team knowledge for AI tools.",
-  "version": "3.1.0",
+  "version": "3.1.3",
   "websiteUrl": "https://always-on.cloud",
+  "repository": {
+    "url": "https://github.com/Manzela/alwayson-memory-mcp",
+    "source": "github",
+    "id": "1479705684"
+  },
   "icons": [
     {
       "src": "https://always-on.cloud/icon-512.png",
       "mimeType": "image/png",
-      "sizes": [
-        "512x512"
-      ],
+      "sizes": ["512x512"],
       "theme": "dark"
     },
     {
       "src": "https://always-on.cloud/icon-light-512.png",
       "mimeType": "image/png",
-      "sizes": [
-        "512x512"
-      ],
+      "sizes": ["512x512"],
       "theme": "light"
     },
     {
@@ -30,11 +31,16 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://always-on.cloud/mcp"
+      "url": "https://always-on.cloud/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer API key (or sign in via browser OAuth 2.1 discovered automatically via RFC 9728 on /mcp).",
+          "isRequired": false,
+          "isSecret": true,
+          "placeholder": "Bearer awm_..."
+        }
+      ]
     }
-  ],
-  "repository": {
-    "url": "https://github.com/Manzela/alwayson-memory-mcp",
-    "source": "github"
-  }
+  ]
 }

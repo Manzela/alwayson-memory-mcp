@@ -1,6 +1,6 @@
 {
   "name": "alwayson-memory",
-  "version": "3.1.0",
+  "version": "3.1.3",
   "description": "Persistent project memory, structured session handoffs, and project-scoped team knowledge over Streamable HTTP MCP. Docs: https://always-on.cloud/docs | Agent skill: https://always-on.cloud/skill.md",
   "author": {
     "name": "AlwaysOn Memory",

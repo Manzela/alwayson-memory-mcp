@@ -149,7 +149,7 @@ Every tool declares explicit MCP annotations (`title`, `readOnlyHint`, `destruct
 ## Packaged Manifests in This Repository
 
 - [`package.json`](package.json), [`bin/`](bin/), [`lib/`](lib/), [`test/`](test/) — Zero-dependency MIT companion CLI (`v3.2.0`)
-- [`server.json`](server.json) — Official MCP Registry manifest (`cloud.always-on/memory@3.1.0`)
+- [`server.json`](server.json) — Official MCP Registry manifest (`cloud.always-on/memory@3.1.3`)
 - [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json), [`.claude-plugin/plugin.json`](.claude-plugin/plugin.json) &amp; [`.mcp.json`](.mcp.json) — Claude Code Plugin Marketplace &amp; plugin bundle
 - [`POWER.md`](POWER.md), [`mcp.json`](mcp.json) &amp; [`steering/getting-started.md`](steering/getting-started.md) — Kiro Power package
 - [`gemini-extension.json`](gemini-extension.json) &amp; [`GEMINI.md`](GEMINI.md) — Gemini CLI extension manifest &amp; context guide

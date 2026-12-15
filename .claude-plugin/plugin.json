@@ -1,7 +1,7 @@
 {
   "name": "alwayson-memory",
-  "version": "3.1.3",
-  "description": "Persistent project memory, structured session handoffs, and project-scoped team knowledge over Streamable HTTP MCP. Docs: https://always-on.cloud/docs | Agent skill: https://always-on.cloud/skill.md",
+  "version": "3.1.4",
+  "description": "Save a decision in Claude Code and pick up the task in your next session or another AI tool.",
   "author": {
     "name": "AlwaysOn Memory",
     "email": "support@always-on.cloud",

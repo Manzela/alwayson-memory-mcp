@@ -1,6 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="112" fill="#fafaf8"/>
-  <rect x="24" y="24" width="464" height="464" rx="92" fill="none" stroke="#d8d8d2" stroke-width="8"/>
-  <circle cx="256" cy="256" r="144" fill="none" stroke="#121211" stroke-opacity="0.28" stroke-width="24"/>
-  <circle cx="256" cy="256" r="64" fill="#f2b544" stroke="#c98a14" stroke-width="4"/>
+  <defs><linearGradient id="ink" x2=".72" y2="1"><stop stop-color="#9985ff"/><stop offset=".52" stop-color="#6746ff"/><stop offset="1" stop-color="#4728db"/></linearGradient></defs>
+  <rect x="2" y="2" width="508" height="508" rx="124" fill="url(#ink)" stroke="#fafaf8" stroke-opacity=".54" stroke-width="4"/>
+  <path transform="translate(80 124) scale(5.5)" d="M32 24C24 14 21 10 15 10C6 10 2 17 2 24S6 38 15 38C27 38 37 10 49 10C58 10 62 17 62 24S58 38 49 38C43 38 40 34 32 24Z" fill="none" stroke="white" stroke-width="8.5"/>
 </svg>

@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "name": "AlwaysOn Memory",
   "tagline": "New AI session. Same project context.",
-  "description": "Persistent project memory, structured handoffs, and project-scoped team knowledge accessible from Claude, Claude Code, Cursor, VS Code, Codex, Grok, and any MCP client. Every memory is visible, editable, automatically scrubbed of secrets, and exportable anytime.",
+  "description": "Save project decisions in Claude or Claude Code. When you switch tools, ask for the latest handoff to see what changed and what to do next.",
   "category": "Developer Tools",
   "support_email": "support@always-on.cloud",
   "remote_mcp_url": "https://always-on.cloud/mcp",

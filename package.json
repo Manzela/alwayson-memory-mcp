@@ -1,7 +1,7 @@
 {
   "name": "alwayson-memory-mcp",
-  "version": "3.2.0",
-  "description": "Zero-dependency companion CLI for AlwaysOn Memory: 19-client auto-detect setup, remote MCP & OAuth doctor, connectivity verify, and offline recall demo.",
+  "version": "3.2.1",
+  "description": "Set up AlwaysOn Memory, check MCP connections and troubleshoot sign-in from the terminal. Includes an offline demo.",
   "license": "MIT",
   "type": "module",
   "engines": {
@@ -19,7 +19,7 @@
     "demo.tape"
   ],
   "scripts": {
-    "test": "node --test test/cli.test.mjs"
+    "test": "node --test test/*.test.mjs"
   },
   "keywords": [
     "mcp",

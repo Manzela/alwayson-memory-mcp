@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "cloud.always-on/docs",
   "title": "AlwaysOn Memory Docs",
-  "description": "Zero-auth docs MCP for AlwaysOn Memory: 19 client setups, tool schemas, and troubleshooting.",
-  "version": "3.1.3",
+  "description": "Browse 19 AI tool setup guides, tool definitions and fixes for AlwaysOn Memory. No sign-in needed.",
+  "version": "3.1.4",
   "websiteUrl": "https://always-on.cloud/docs",
   "repository": {
     "url": "https://github.com/Manzela/alwayson-memory-mcp",

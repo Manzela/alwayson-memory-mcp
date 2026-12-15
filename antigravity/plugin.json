@@ -2,8 +2,8 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "alwayson-memory",
   "displayName": "AlwaysOn Memory",
-  "version": "3.1.3",
-  "description": "Persistent project memory, structured session handoffs, and project-scoped team knowledge for AI tools over Streamable HTTP MCP.",
+  "version": "3.1.4",
+  "description": "Save project decisions in Antigravity and resume the task in another AI tool.",
   "category": [
     "Developer Tools",
     "Productivity"

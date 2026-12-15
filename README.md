@@ -2,11 +2,11 @@
   <img src="assets/icon-512.png" alt="AlwaysOn Memory" width="88" height="88" />
 </p>
 
-<h1 align="center">AlwaysOn Memory — Remote MCP Server, Companion CLI &amp; Client Packaging</h1>
+<h1 align="center">AlwaysOn Memory</h1>
 
 <p align="center">
-  <strong>New AI session. Same project context.</strong><br />
-  Persistent project memory, structured session handoffs, and zero-dependency terminal setup &amp; diagnostics over Streamable HTTP MCP (<code>https://always-on.cloud/mcp</code>).
+  <strong>Switch AI tools. Keep your context.</strong><br />
+  Save a decision in Claude Code, then ask Cursor or ChatGPT what changed and what to do next.
 </p>
 
 <p align="center">
@@ -24,14 +24,11 @@
 
 ---
 
-![AlwaysOn Memory Hero](assets/screenshots/home-light.png)
+![AlwaysOn shares decisions and next steps across your AI tools.](assets/og.png)
 
-## Companion CLI (`v3.2.0`, MIT, Zero Dependencies, Node.js >= 22)
+## Try the CLI
 
-Solve two daily MCP setup headaches directly from your terminal:
-
-1. **Auto-detect local AI tools (`setup`)** across 19 editors, CLIs, and chat connectors with zero background telemetry.
-2. **Diagnose opaque `401`, CORS, TLS, and malformed config errors (`doctor` &amp; `verify`)** and print exact 1-line fixes.
+You need Node.js 22 or later. Use the CLI to connect a tool or check an existing connection. The demo runs locally with sample data. The CLI and client files use the MIT license. The hosted service runs separately.
 
 ```bash
 # 1. Watch an offline Claude Code -> Cursor recall demo (0 signup, 0 network calls)
@@ -47,7 +44,7 @@ npx alwayson-memory-mcp doctor
 npx alwayson-memory-mcp verify --url https://always-on.cloud/docs/mcp
 ```
 
-Or install globally:
+If you install the package globally, use the shorter command name.
 
 ```bash
 npm install -g alwayson-memory-mcp
@@ -140,7 +137,7 @@ Connect any coding agent to **`https://always-on.cloud/docs/mcp`** for live docu
 
 Every tool declares explicit MCP annotations (`title`, `readOnlyHint`, `destructiveHint`, `idempotentHint`, `openWorldHint`).
 
-## Honest Tradeoffs (Where Other Tools Win Today)
+## Search, storage and access
 
 - **Deterministic keyword search today:** AlwaysOn Memory uses deterministic keyword matching rather than semantic vector paraphrase search or a visual knowledge-graph UI. Vote on semantic search at [always-on.cloud/roadmap](https://always-on.cloud/roadmap).
 - **Explicit memory writes only:** Nothing is silently scraped or captured in the background; your assistant saves pages and handoffs explicitly via MCP tools.
@@ -148,8 +145,8 @@ Every tool declares explicit MCP annotations (`title`, `readOnlyHint`, `destruct
 
 ## Packaged Manifests in This Repository
 
-- [`package.json`](package.json), [`bin/`](bin/), [`lib/`](lib/), [`test/`](test/) — Zero-dependency MIT companion CLI (`v3.2.0`)
-- [`server.json`](server.json) — Official MCP Registry manifest (`cloud.always-on/memory@3.1.3`)
+- [`package.json`](package.json), [`bin/`](bin/), [`lib/`](lib/), [`test/`](test/) — MIT-licensed CLI with no runtime dependencies
+- [`server.json`](server.json) — Official MCP Registry manifest (`cloud.always-on/memory@3.1.4`)
 - [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json), [`.claude-plugin/plugin.json`](.claude-plugin/plugin.json) &amp; [`.mcp.json`](.mcp.json) — Claude Code Plugin Marketplace &amp; plugin bundle
 - [`POWER.md`](POWER.md), [`mcp.json`](mcp.json) &amp; [`steering/getting-started.md`](steering/getting-started.md) — Kiro Power package
 - [`gemini-extension.json`](gemini-extension.json) &amp; [`GEMINI.md`](GEMINI.md) — Gemini CLI extension manifest &amp; context guide
@@ -159,7 +156,9 @@ Every tool declares explicit MCP annotations (`title`, `readOnlyHint`, `destruct
 - [`connectors/`](connectors/) — Reference connector descriptors for ChatGPT, Claude, and Grok
 - [`llms-install.md`](llms-install.md) — Autonomous installer instructions for Cline &amp; Roo Code
 
-## Security, Privacy &amp; Support
+## Security, privacy and support
+
+Read the [contribution guide](CONTRIBUTING.md) or [report a security issue privately](SECURITY.md).
 
 - **Security Policy (RFC 9116):** https://always-on.cloud/.well-known/security.txt
 - **Privacy Policy:** https://always-on.cloud/privacy

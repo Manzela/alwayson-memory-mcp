@@ -9,14 +9,14 @@ Set Padding 20
 Set Theme "Catppuccin Mocha"
 Set TypingSpeed 40ms
 
-Type "npx alwayson-mcp demo"
+Type "npx alwayson-memory-mcp demo"
 Enter
 Sleep 4s
 
-Type "npx alwayson-mcp doctor --offline"
+Type "npx alwayson-memory-mcp doctor --offline"
 Enter
 Sleep 5s
 
-Type "npx alwayson-mcp setup"
+Type "npx alwayson-memory-mcp setup"
 Enter
 Sleep 5s

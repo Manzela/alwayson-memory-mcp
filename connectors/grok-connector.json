@@ -1,6 +1,6 @@
 {
   "name": "AlwaysOn Memory",
-  "description": "Persistent project memory and session handoffs for Grok Web Connectors, Grok Build CLI, and xAI API Remote MCP tools.",
+  "description": "Save project decisions in Grok and pick up the same task in another AI tool. Works with Grok Web, Grok Build CLI and the xAI API over MCP.",
   "support_email": "support@always-on.cloud",
   "homepage_url": "https://always-on.cloud",
   "documentation_url": "https://always-on.cloud/docs",
@@ -28,7 +28,7 @@
     "type": "mcp",
     "server_url": "https://always-on.cloud/mcp",
     "server_label": "alwayson",
-    "server_description": "Persistent project memory, search, and session handoffs",
+    "server_description": "Save project decisions, search your notes and resume a task in another AI tool.",
     "authorization": "Bearer YOUR_CONNECTION_KEY"
   }
 }

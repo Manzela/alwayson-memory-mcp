@@ -46,6 +46,6 @@ If the client prefers static bearer headers instead of OAuth 2.1:
 
 ## Verify Installation
 
-Call `memory_status` (or `memory_briefing`) to confirm connectivity. All 16 memory tools (`memory_write_page`, `memory_patch_page`, `memory_read_page`, `memory_delete_page`, `memory_query`, `memory_explore`, `memory_recent`, `memory_briefing`, `memory_status`, `memory_handoff_begin`, `memory_handoff_list`, `memory_handoff_accept`, `memory_handoff_cancel`, `memory_message_send`, `memory_message_list`, `memory_message_pop`) become available immediately.
+Use `tools/list` to check which tools are available. With a workspace connection, call `memory_status` to verify access. Only call `memory_handoff_share` if the user asks for a link that anyone can open.
 
 Full documentation: `https://always-on.cloud/docs` | Public Docs MCP (no auth): `https://always-on.cloud/docs/mcp` | Support: `support@always-on.cloud`.

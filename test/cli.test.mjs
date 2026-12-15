@@ -331,7 +331,7 @@ test("doctor catches malformed TOML and client schema field mismatch", async () 
 test("package has zero runtime dependencies and zero banned copy terms in README or demo", async () => {
   const pkg = JSON.parse(fs.readFileSync(path.join(PKG_ROOT, "package.json"), "utf8"));
   assert.equal(pkg.name, "alwayson-memory-mcp");
-  assert.equal(pkg.version, "3.2.0");
+  assert.equal(pkg.version, "3.2.1");
   assert.equal(pkg.license, "MIT");
   assert.equal(pkg.dependencies, undefined);
 

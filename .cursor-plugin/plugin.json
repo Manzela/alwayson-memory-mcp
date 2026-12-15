@@ -2,8 +2,8 @@
   "$schema": "https://cursor.com/schemas/cursor-plugin/plugin.json",
   "name": "alwayson-memory",
   "displayName": "AlwaysOn Memory",
-  "description": "Carry architecture decisions, explicit project memory, and active session handoffs between Cursor, Claude Code, Codex, and web AI apps over hosted Streamable HTTP MCP.",
-  "version": "3.2.0",
+  "description": "Save a decision in Cursor and resume the task in another AI tool.",
+  "version": "3.2.1",
   "publisher": "AlwaysOn",
   "author": {
     "name": "AlwaysOn",

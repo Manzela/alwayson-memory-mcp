@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "name": "AlwaysOn Memory",
-  "tagline": "New AI session. Same project context.",
+  "tagline": "Switch AI tools. Keep your context.",
   "description": "Save project decisions in Claude or Claude Code. When you switch tools, ask for the latest handoff to see what changed and what to do next.",
   "category": "Developer Tools",
   "support_email": "support@always-on.cloud",
